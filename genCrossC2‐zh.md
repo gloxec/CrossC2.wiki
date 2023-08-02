@@ -3,7 +3,7 @@
 ## CLI生成
 
 * 当teamserver配置了c2profile时，可选择:
-    * 1. 自动解析c2profile  (推荐)
+    * 1. 自动解析c2profile (推荐🔥)
     * 2. 生成c2profile对应的rebind库
     
 * 当使用域前置等转发方式时, 除了(自解析c2profile)/(指定rebind库)外，生成时同样需要注意C2_HOST字段:
@@ -31,7 +31,7 @@
 ```
 
 
-### 1. 自动解析c2profile  (推荐)
+### 1. 自动解析c2profile (推荐🔥)
 
 可直接传入c2profile进行自动解析，无须自己实现rebind库等
 `$ genCrossC2 www.example.com 443 .cobaltstrike.beacon_keys ";;c2profile.profile" Linux x64 beacon.out`
